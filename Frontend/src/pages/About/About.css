@@ -1,0 +1,144 @@
+.about-page-section {
+  padding: 100px 0;
+  background-color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.about-page-title {
+  font-weight: 300;
+  font-size: 2.5rem;
+  color: #333333;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.about-page-title span {
+  font-weight: 800;
+  color: #ed2553;
+}
+
+.about-page-img-wrapper {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid #ed2553;
+}
+
+.about-page-img {
+  width: 100%;
+  display: block;
+}
+
+.about-page-subtitle {
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.about-page-subtitle span {
+  font-weight: 700;
+  color: #ed2553;
+}
+
+.about-page-text {
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.about-page-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.about-page-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.about-page-feature svg {
+  color: #ed2553;
+  font-size: 1rem;
+}
+
+/* Stats */
+.about-stats-section {
+  padding: 80px 0;
+  background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.85)),
+    url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.about-stat-number {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #ed2553;
+  margin-bottom: 4px;
+}
+
+.about-stat-label {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Mission & Vision */
+.about-mission-section {
+  padding: 100px 0;
+  background-color: #fcf8f9;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.about-mission-card {
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 14px;
+  padding: 40px 32px;
+  height: 100%;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-mission-card:hover {
+  border-color: #ed2553;
+  box-shadow: 0 10px 30px rgba(237, 37, 83, 0.1);
+}
+
+.about-mission-heading {
+  font-weight: 300;
+  font-size: 1.5rem;
+  color: #333333;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.about-mission-heading span {
+  font-weight: 700;
+  color: #ed2553;
+}
+
+.about-mission-card p {
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .about-page-features {
+    grid-template-columns: 1fr;
+  }
+  .about-page-subtitle {
+    font-size: 1.5rem;
+  }
+}

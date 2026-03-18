@@ -1,0 +1,62 @@
+.page-banner {
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 180px 0 120px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.page-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.page-banner-title {
+  font-weight: 300;
+  font-size: 2.8rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.page-banner-breadcrumb {
+  font-size: 0.95rem;
+}
+
+.page-banner-breadcrumb a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.page-banner-breadcrumb a:hover {
+  color: #ed2553;
+}
+
+.page-banner-sep {
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 10px;
+}
+
+.page-banner-current {
+  color: #ed2553;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .page-banner {
+    padding: 100px 0 60px;
+  }
+  .page-banner-title {
+    font-size: 2rem;
+    letter-spacing: 2px;
+  }
+}

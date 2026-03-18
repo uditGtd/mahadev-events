@@ -1,0 +1,105 @@
+/* Main Section Wrapper */
+.about-section {
+  background-color: #fcf8f9; /* Soft light pinkish/white background */
+  /* Agar aapke paas floral watermark image hai, toh yahan background-image url() add kar sakte hain */
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif; /* Recommended modern font */
+}
+
+/* Floating Blurred Petals */
+.floating-petal {
+  position: absolute;
+  filter: blur(4px);
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.petal-left {
+  top: 15%;
+  left: 10%;
+  width: 150px;
+  transform: rotate(-15deg);
+}
+
+.petal-right {
+  top: 5%;
+  right: 5%;
+  width: 100px;
+  transform: rotate(45deg);
+}
+
+/* Typography */
+.about-title {
+  font-weight: 300;
+  font-size: 2.5rem;
+  color: #333333;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.about-title span {
+  font-weight: 800;
+  color: #ed2553;
+}
+
+/* Custom Heart Separator */
+.separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0 30px;
+}
+
+.separator .line {
+  width: 40px;
+  height: 1px;
+  background-color: #cccccc;
+}
+
+.separator .hearts svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Text Content */
+.about-highlight {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #111111;
+  line-height: 1.8;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.about-desc {
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Read More Button */
+.btn-read-more {
+  background-color: #ed2553 !important;
+  color: #ffffff !important;
+  border: none;
+  padding: 12px 35px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 30px; /* Pill shape */
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 10px rgba(237, 37, 83, 0.2);
+}
+
+.btn-read-more:hover {
+  background-color: #d81c46 !important;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(237, 37, 83, 0.3);
+}
+

@@ -1,0 +1,227 @@
+/* Container Background to ensure white theme */
+.events-gallery-wrapper {
+  background-color: #ffffff;
+  padding: 100px 0;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-petal-1 {
+  top: 5%;
+  left: 2%;
+  width: 130px;
+  transform: rotate(60deg);
+}
+
+.gallery-petal-2 {
+  bottom: 8%;
+  right: 3%;
+  width: 100px;
+  transform: rotate(-40deg);
+}
+
+/* Gallery Title Color */
+/* .gallery-title {
+  color: #ed2553 !important;
+} */
+
+/* Section Title */
+.gallery-title {
+  font-weight: 300 !important;
+  font-size: 2.5rem !important;
+  color: #333333 !important;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.gallery-title span {
+  font-weight: 800 !important;
+  color: #ed2553 !important;
+}
+
+/* --- Styling for the custom filter buttons --- */
+.custom-filter-btn {
+  /* Outline style using theme color */
+  border: 2px solid #ed2553 !important;
+  color: #ed2553 !important;
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 8px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover state: fill with color */
+.custom-filter-btn:hover {
+  background-color: #ed2553;
+  color: #ffffff;
+}
+
+/* Active state: filled and slight shadow */
+.custom-filter-btn.active {
+  background-color: #ed2553 !important;
+  color: #ffffff !important;
+  border-color: #ed2553 !important;
+  box-shadow: 0 4px 10px rgba(237, 37, 83, 0.3);
+}
+
+/* --- Card & Image Styling --- */
+.gallery-card {
+  border-radius: 0px !important;
+  border: 3px solid #ed2553 !important;
+  background-color: #ffffff;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  /* Aspect ratio ensures images look good even if originals vary */
+  aspect-ratio: 4 / 3; 
+}
+
+/* Image styling - fills entire card */
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+   border-radius: 0px !important;
+}
+
+/* Zoom effect on hover */
+.gallery-card:hover .gallery-img {
+  transform: scale(1.1);
+}
+
+/* Lift card on hover */
+.gallery-card:hover {
+  box-shadow: 0 10px 25px rgba(237, 37, 83, 0.2) !important;
+  transform: translateY(-5px);
+}
+
+/* --- Animation --- */
+.gallery-item {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Bottom "All Services" Button */
+.btn-all-gallery {
+  background-color: #ed2553 !important;
+  color: #ffffff !important;
+  border: none;
+  padding: 12px 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  margin-top: 20px;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 10px rgba(237, 37, 83, 0.2);
+}
+
+.btn-all-gallery:hover {
+  background-color: #d81c46;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(237, 37, 83, 0.3);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== Image Modal ====== */
+.gallery-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.gallery-modal-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Controls Bar */
+.gallery-modal-controls {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 8px 16px;
+  border-radius: 30px;
+}
+
+.gallery-modal-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.gallery-modal-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.gallery-modal-close {
+  color: #ed2553;
+  font-size: 1.6rem;
+  margin-left: 8px;
+}
+
+.gallery-modal-zoom-level {
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-width: 45px;
+  text-align: center;
+  user-select: none;
+}
+
+/* Image Container */
+.gallery-modal-img-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  user-select: none;
+}
+
+.gallery-modal-img {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+  transition: transform 0.15s ease;
+  user-select: none;
+}

@@ -1,0 +1,156 @@
+/* Main Wrapper */
+.hero-wedding-wrapper {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden; /* Taki zoom hone par image bahar na nikle */
+}
+
+/* Background Slider Container */
+.bg-slider-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Individual Slides */
+.bg-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0; /* By default invisible */
+  transition: opacity 1.5s ease-in-out; /* Smooth fade in/out */
+}
+
+/* Active Slide - Fades in and starts zooming */
+.bg-slide.active {
+  opacity: 1;
+  animation: slowZoom 6s linear forwards; /* Zoom animation */
+}
+
+/* Slow Zoom Animation (Ken Burns Effect) */
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.12); /* Halki si zoom hogi */
+  }
+}
+
+/* Dark overlay to make text pop */
+.hero-overlay {
+  position: absolute;
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Slightly darker for better contrast */
+  z-index: 1; /* Keeps it above the images */
+}
+
+/* Container for content needs to be above the overlay */
+.hero-content-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* The outer translucent border of the box */
+.glass-box-outer {
+  /* background: rgba(0, 0, 0, 0.45); */
+  background: #ffffff45;
+    padding: 8px;
+  margin-left: 8%; 
+  max-width: 420px;
+}
+
+/* The inner border with text */
+.glass-box-inner {
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  padding: 50px 40px;
+  text-align: center;
+  color: white;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.hero-subtitle strong {
+  font-weight: 700;
+}
+
+.smile-icon {
+  color: #ff4d6d;
+  font-style: normal;
+  font-weight: bold;
+}
+
+/* Pink Enquiry Button */
+.btn-enquiry {
+  background-color: #ff5e7e !important;
+  color: white !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 30px;
+  border-radius: 4px;
+  border: 2px solid #ff0033 !important;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-enquiry:hover {
+  background-color: #e04564 !important;
+  color: white !important;
+}
+
+/* Side Arrows */
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  background: rgba(0,0,0,0.4);
+  width: 40px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 3; /* Above everything */
+  font-size: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.carousel-arrow:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+.arrow-left { left: 0; }
+.arrow-right { right: 0; }
+
+@media (max-width: 768px) {
+  .glass-box-outer {
+    margin: 0 auto; /* Center on mobile */
+  }
+}

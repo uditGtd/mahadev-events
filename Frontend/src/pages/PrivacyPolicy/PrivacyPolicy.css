@@ -1,0 +1,69 @@
+.policy-section {
+  padding: 100px 0;
+  background-color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.policy-updated {
+  font-size: 0.9rem;
+  color: #ed2553;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.policy-block {
+  margin-bottom: 36px;
+}
+
+.policy-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 14px;
+}
+
+.policy-text {
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.policy-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.policy-list li {
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.policy-list li strong {
+  color: #333333;
+}
+
+.policy-contact li {
+  list-style: none;
+}
+
+.policy-contact {
+  padding-left: 0;
+}
+
+@media (max-width: 768px) {
+  .policy-section {
+    padding: 60px 0;
+  }
+
+  .policy-heading {
+    font-size: 1.1rem;
+  }
+
+  .policy-text,
+  .policy-list li {
+    font-size: 0.9rem;
+  }
+}

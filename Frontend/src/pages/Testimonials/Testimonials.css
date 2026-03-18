@@ -1,0 +1,95 @@
+.testimonials-page-section {
+  padding: 100px 0;
+  background-color: #fcf8f9;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.testimonials-page-title {
+  font-weight: 300;
+  font-size: 2.5rem;
+  color: #333333;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.testimonials-page-title span {
+  font-weight: 800;
+  color: #ed2553;
+}
+
+.testimonials-page-card {
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 14px;
+  padding: 36px 30px;
+  height: 100%;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonials-page-card:hover {
+  border-color: #ed2553;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(237, 37, 83, 0.12);
+}
+
+.testimonials-page-quote {
+  font-size: 1.5rem;
+  color: #ed2553;
+  margin-bottom: 18px;
+  opacity: 0.8;
+}
+
+.testimonials-page-text {
+  font-size: 1rem;
+  color: #444444;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.testimonials-page-stars {
+  display: flex;
+  gap: 4px;
+  color: #f5a623;
+  font-size: 0.9rem;
+  margin-bottom: 22px;
+}
+
+.testimonials-page-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testimonials-page-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ed2553;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonials-page-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+}
+
+.testimonials-page-role {
+  font-size: 0.85rem;
+  color: #777777;
+}
+
+@media (max-width: 768px) {
+  .testimonials-page-section {
+    padding: 70px 0;
+  }
+  .testimonials-page-title {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,187 @@
+/* --- Variables & Base --- */
+:root {
+  --theme-color: #ed2553;
+  --theme-color-hover: #c91841; /* Slightly darker for hover states */
+  --text-dark: #2d3436;
+  --text-muted: #636e72;
+  --bg-light: #fafafa;
+  --input-border: #dfe6e9;
+}
+
+.modern-contact-section {
+  background-color: var(--bg-light);
+  min-height: 100vh;
+  padding: 100px 0;
+  display: flex;
+  align-items: center;
+}
+
+.theme-color {
+  color: var(--theme-color);
+}
+
+/* --- Entrance Animation --- */
+.contact-card-animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.contact-card-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Left Column: Image & Overlay --- */
+.image-container {
+  overflow: hidden;
+}
+
+.contact-image {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+/* Subtle zoom effect on hover over the left side */
+.image-container:hover .contact-image {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* A gradient overlay using the theme color with transparency */
+  /* background: linear-gradient(to bottom, rgba(237, 37, 83, 0.4), rgba(237, 37, 83, 0.8)); */
+  background: linear-gradient(135deg, #24072300 0%, #9d02936f 70%);
+  z-index: 1;
+}
+
+.image-text {
+  position: absolute;
+  bottom: 15%;
+  left: 10%;
+  right: 10%;
+  z-index: 2;
+  text-align: center;
+}
+
+/* --- Right Column: Modern Form Styles --- */
+.form-container {
+  background-color: #ffffff;
+}
+
+/* Custom Input Styling */
+.form-input {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 1rem;
+  color: var(--text-dark);
+  border: none;
+  border-bottom: 2px solid var(--input-border);
+  outline: none;
+  background: transparent;
+  transition: border-color 0.3s ease;
+}
+
+.textarea-input {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Animated Highlight Bar under inputs */
+.input-highlight {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background-color: var(--theme-color);
+  transition: width 0.4s ease;
+}
+
+.form-input:focus ~ .input-highlight {
+  width: 100%;
+}
+
+/* Floating Labels Magic */
+.floating-label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  font-size: 1rem;
+  color: var(--text-muted);
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+/* Move label up when focused or when there's text (placeholder=" " hack) */
+.form-input:focus ~ .floating-label,
+.form-input:not(:placeholder-shown) ~ .floating-label {
+  top: -15px;
+  font-size: 0.85rem;
+  color: var(--theme-color);
+  font-weight: 500;
+}
+
+/* Specific fix for select dropdown floating label */
+.custom-select {
+  appearance: none; /* remove default arrow */
+  cursor: pointer;
+}
+
+/* Add custom arrow for select */
+.custom-select-wrapper::after {
+  content: '\25BC';
+  position: absolute;
+  top: 15px;
+  right: 5px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.custom-select:focus ~ .select-label,
+.custom-select:valid ~ .select-label {
+  top: -15px;
+  font-size: 0.85rem;
+  color: var(--theme-color);
+  font-weight: 500;
+}
+
+
+/* --- Modern Button --- */
+.theme-btn {
+  background-color: var(--theme-color);
+  color: white;
+  border: 2px solid var(--theme-color);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Button Hover Sweep Effect */
+.theme-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background-color: white;
+  z-index: -1;
+  transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.theme-btn:hover {
+  color: var(--theme-color);
+  box-shadow: 0 8px 15px rgba(237, 37, 83, 0.2) !important;
+}
+
+.theme-btn:hover::before {
+  width: 100%;
+}

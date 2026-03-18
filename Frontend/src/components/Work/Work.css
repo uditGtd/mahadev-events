@@ -1,0 +1,84 @@
+/* Work Section Background Wrapper */
+.work-section {
+  position: relative;
+  /* Aap yahan apne green pandal/venue ka image URL daal sakte hain */
+  background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Halki si parallax feel ke liye */
+  padding: 100px 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Optional Dark Overlay if the background is too bright */
+.work-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2); 
+  z-index: 1;
+}
+
+/* Ensure content stays above overlay */
+.work-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Translucent Red Circles */
+.work-circle {
+  width: 220px;
+  height: 220px;
+  background-color: rgba(237, 37, 83, 0.85);
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4) !important;
+  transition: transform 0.3s ease;
+}
+
+.work-circle:hover {
+  transform: translateY(-10px); /* Hover karne par thoda upar uthega */
+}
+
+/* Icons inside the circle */
+.work-icon-wrapper {
+  margin-bottom: 5px;
+}
+
+.work-icon-wrapper svg {
+  width: 45px;
+  height: 45px;
+  color: #ffffff;
+}
+
+/* Stats Typography */
+.work-number {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.work-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+/* Responsive fixes */
+@media (max-width: 992px) {
+  .work-circle {
+    margin-bottom: 30px;
+  }
+}

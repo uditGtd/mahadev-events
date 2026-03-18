@@ -1,0 +1,63 @@
+.cursor-hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 99999;
+  overflow: hidden;
+}
+
+.cursor-heart {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: heartFloat 1.2s ease-out forwards;
+}
+
+/* Heart shape using CSS */
+.cursor-heart::before,
+.cursor-heart::after {
+  content: '';
+  position: absolute;
+  width: 50%;
+  height: 80%;
+  background: #ed2553;
+  border-radius: 50% 50% 0 0;
+}
+
+.cursor-heart::before {
+  left: 50%;
+  transform-origin: 0 100%;
+  transform: rotate(-45deg);
+}
+
+.cursor-heart::after {
+  left: 0;
+  transform-origin: 100% 100%;
+  transform: rotate(45deg);
+}
+
+@keyframes heartFloat {
+  0% {
+    opacity: var(--start-opacity, 0.7);
+    transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+  }
+  30% {
+    opacity: 0.9;
+    transform: translate(
+        calc(-50% + var(--drift-x) * 0.3),
+        calc(-50% + var(--drift-y) * 0.3)
+      )
+      scale(1) rotate(calc(var(--rotation) * 0.3));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(
+        calc(-50% + var(--drift-x)),
+        calc(-50% + var(--drift-y))
+      )
+      scale(0.6) rotate(var(--rotation));
+  }
+}

@@ -1,0 +1,8 @@
+/* Global Floating Petals */
+.floating-petal {
+  position: absolute;
+  filter: blur(4px);
+  z-index: 0;
+  opacity: 0.8;
+  pointer-events: none;
+}
